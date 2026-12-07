@@ -1,0 +1,185 @@
+
+{
+  "building": {
+    "name": "UTP Arequipa",
+    "campus": "Sede Parra 1",
+    "levels": ["S1", "01", "02", "03", "04"]
+  },
+  "horizontal_layout": {
+    "type": "square",
+    "pavilions": ["C", "F", "E", "D"],
+    "connections": [
+      ["C", "F"],
+      ["F", "E"],
+      ["E", "D"],
+      ["D", "C"]
+    ],
+    "diagonal_connections": []
+  },
+  "vertical_connections": [
+    {
+      "id": "STAIR_C",
+      "type": "stairs",
+      "pavilion": "C",
+      "position": "center",
+      "levels": ["S1", "01", "02", "03", "04"]
+    },
+    {
+      "id": "STAIR_E",
+      "type": "stairs",
+      "pavilion": "E",
+      "position": "center",
+      "levels": ["S1", "01", "02", "03", "04"]
+    },
+    {
+      "id": "ELEVATOR_FE",
+      "type": "elevator",
+      "between": ["F", "E"],
+      "levels": ["S1", "01", "02", "03", "04"]
+    },
+    {
+      "id": "ELEVATOR_FC",
+      "type": "elevator",
+      "between": ["F", "C"],
+      "levels": ["S1", "01", "02", "03", "04"]
+    },
+    {
+      "id": "ELEVATOR_CD",
+      "type": "elevator",
+      "between": ["C", "D"],
+      "levels": ["S1", "01", "02", "03", "04"]
+    }
+  ],
+  "special_locations": [
+    {
+      "id": "CAFETERIA",
+      "name": "Cafetería",
+      "type": "cafeteria",
+      "level": "S1",
+      "pavilion": "E"
+    },
+    {
+      "id": "COMMUNITY_AREA",
+      "name": "Zona comunitaria",
+      "type": "community_area",
+      "level": "S1",
+      "position": "center",
+      "mandatory_route_point": false
+    }
+  ],
+  "classroom_rules": {
+    "format": "PAVILION + FLOOR + ROOM",
+    "rooms_per_floor": 6,
+    "room_numbers": ["01", "02", "03", "04", "05", "06"],
+    "pavilion_E": {
+      "floor_01_has_classrooms": false
+    },
+    "basement_has_classrooms": false
+  },
+  "classrooms": [
+    {"code": "C0101", "name": "Aula C0101", "pavilion": "C", "level": "01", "access_node": "PAV_C_01"},
+    {"code": "C0102", "name": "Aula C0102", "pavilion": "C", "level": "01", "access_node": "PAV_C_01"},
+    {"code": "C0103", "name": "Aula C0103", "pavilion": "C", "level": "01", "access_node": "PAV_C_01"},
+    {"code": "C0104", "name": "Aula C0104", "pavilion": "C", "level": "01", "access_node": "PAV_C_01"},
+    {"code": "C0105", "name": "Aula C0105", "pavilion": "C", "level": "01", "access_node": "PAV_C_01"},
+    {"code": "C0106", "name": "Aula C0106", "pavilion": "C", "level": "01", "access_node": "PAV_C_01"},
+
+    {"code": "C0201", "name": "Aula C0201", "pavilion": "C", "level": "02", "access_node": "PAV_C_02"},
+    {"code": "C0202", "name": "Aula C0202", "pavilion": "C", "level": "02", "access_node": "PAV_C_02"},
+    {"code": "C0203", "name": "Aula C0203", "pavilion": "C", "level": "02", "access_node": "PAV_C_02"},
+    {"code": "C0204", "name": "Aula C0204", "pavilion": "C", "level": "02", "access_node": "PAV_C_02"},
+    {"code": "C0205", "name": "Aula C0205", "pavilion": "C", "level": "02", "access_node": "PAV_C_02"},
+    {"code": "C0206", "name": "Aula C0206", "pavilion": "C", "level": "02", "access_node": "PAV_C_02"},
+
+    {"code": "C0301", "name": "Aula C0301", "pavilion": "C", "level": "03", "access_node": "PAV_C_03"},
+    {"code": "C0302", "name": "Aula C0302", "pavilion": "C", "level": "03", "access_node": "PAV_C_03"},
+    {"code": "C0303", "name": "Aula C0303", "pavilion": "C", "level": "03", "access_node": "PAV_C_03"},
+    {"code": "C0304", "name": "Aula C0304", "pavilion": "C", "level": "03", "access_node": "PAV_C_03"},
+    {"code": "C0305", "name": "Aula C0305", "pavilion": "C", "level": "03", "access_node": "PAV_C_03"},
+    {"code": "C0306", "name": "Aula C0306", "pavilion": "C", "level": "03", "access_node": "PAV_C_03"},
+
+    {"code": "C0401", "name": "Aula C0401", "pavilion": "C", "level": "04", "access_node": "PAV_C_04"},
+    {"code": "C0402", "name": "Aula C0402", "pavilion": "C", "level": "04", "access_node": "PAV_C_04"},
+    {"code": "C0403", "name": "Aula C0403", "pavilion": "C", "level": "04", "access_node": "PAV_C_04"},
+    {"code": "C0404", "name": "Aula C0404", "pavilion": "C", "level": "04", "access_node": "PAV_C_04"},
+    {"code": "C0405", "name": "Aula C0405", "pavilion": "C", "level": "04", "access_node": "PAV_C_04"},
+    {"code": "C0406", "name": "Aula C0406", "pavilion": "C", "level": "04", "access_node": "PAV_C_04"},
+
+    {"code": "F0101", "name": "Aula F0101", "pavilion": "F", "level": "01", "access_node": "PAV_F_01"},
+    {"code": "F0102", "name": "Aula F0102", "pavilion": "F", "level": "01", "access_node": "PAV_F_01"},
+    {"code": "F0103", "name": "Aula F0103", "pavilion": "F", "level": "01", "access_node": "PAV_F_01"},
+    {"code": "F0104", "name": "Aula F0104", "pavilion": "F", "level": "01", "access_node": "PAV_F_01"},
+    {"code": "F0105", "name": "Aula F0105", "pavilion": "F", "level": "01", "access_node": "PAV_F_01"},
+    {"code": "F0106", "name": "Aula F0106", "pavilion": "F", "level": "01", "access_node": "PAV_F_01"},
+
+    {"code": "F0201", "name": "Aula F0201", "pavilion": "F", "level": "02", "access_node": "PAV_F_02"},
+    {"code": "F0202", "name": "Aula F0202", "pavilion": "F", "level": "02", "access_node": "PAV_F_02"},
+    {"code": "F0203", "name": "Aula F0203", "pavilion": "F", "level": "02", "access_node": "PAV_F_02"},
+    {"code": "F0204", "name": "Aula F0204", "pavilion": "F", "level": "02", "access_node": "PAV_F_02"},
+    {"code": "F0205", "name": "Aula F0205", "pavilion": "F", "level": "02", "access_node": "PAV_F_02"},
+    {"code": "F0206", "name": "Aula F0206", "pavilion": "F", "level": "02", "access_node": "PAV_F_02"},
+
+    {"code": "F0301", "name": "Aula F0301", "pavilion": "F", "level": "03", "access_node": "PAV_F_03"},
+    {"code": "F0302", "name": "Aula F0302", "pavilion": "F", "level": "03", "access_node": "PAV_F_03"},
+    {"code": "F0303", "name": "Aula F0303", "pavilion": "F", "level": "03", "access_node": "PAV_F_03"},
+    {"code": "F0304", "name": "Aula F0304", "pavilion": "F", "level": "03", "access_node": "PAV_F_03"},
+    {"code": "F0305", "name": "Aula F0305", "pavilion": "F", "level": "03", "access_node": "PAV_F_03"},
+    {"code": "F0306", "name": "Aula F0306", "pavilion": "F", "level": "03", "access_node": "PAV_F_03"},
+
+    {"code": "F0401", "name": "Aula F0401", "pavilion": "F", "level": "04", "access_node": "PAV_F_04"},
+    {"code": "F0402", "name": "Aula F0402", "pavilion": "F", "level": "04", "access_node": "PAV_F_04"},
+    {"code": "F0403", "name": "Aula F0403", "pavilion": "F", "level": "04", "access_node": "PAV_F_04"},
+    {"code": "F0404", "name": "Aula F0404", "pavilion": "F", "level": "04", "access_node": "PAV_F_04"},
+    {"code": "F0405", "name": "Aula F0405", "pavilion": "F", "level": "04", "access_node": "PAV_F_04"},
+    {"code": "F0406", "name": "Aula F0406", "pavilion": "F", "level": "04", "access_node": "PAV_F_04"},
+
+    {"code": "E0201", "name": "Aula E0201", "pavilion": "E", "level": "02", "access_node": "PAV_E_02"},
+    {"code": "E0202", "name": "Aula E0202", "pavilion": "E", "level": "02", "access_node": "PAV_E_02"},
+    {"code": "E0203", "name": "Aula E0203", "pavilion": "E", "level": "02", "access_node": "PAV_E_02"},
+    {"code": "E0204", "name": "Aula E0204", "pavilion": "E", "level": "02", "access_node": "PAV_E_02"},
+    {"code": "E0205", "name": "Aula E0205", "pavilion": "E", "level": "02", "access_node": "PAV_E_02"},
+    {"code": "E0206", "name": "Aula E0206", "pavilion": "E", "level": "02", "access_node": "PAV_E_02"},
+
+    {"code": "E0301", "name": "Aula E0301", "pavilion": "E", "level": "03", "access_node": "PAV_E_03"},
+    {"code": "E0302", "name": "Aula E0302", "pavilion": "E", "level": "03", "access_node": "PAV_E_03"},
+    {"code": "E0303", "name": "Aula E0303", "pavilion": "E", "level": "03", "access_node": "PAV_E_03"},
+    {"code": "E0304", "name": "Aula E0304", "pavilion": "E", "level": "03", "access_node": "PAV_E_03"},
+    {"code": "E0305", "name": "Aula E0305", "pavilion": "E", "level": "03", "access_node": "PAV_E_03"},
+    {"code": "E0306", "name": "Aula E0306", "pavilion": "E", "level": "03", "access_node": "PAV_E_03"},
+
+    {"code": "E0401", "name": "Aula E0401", "pavilion": "E", "level": "04", "access_node": "PAV_E_04"},
+    {"code": "E0402", "name": "Aula E0402", "pavilion": "E", "level": "04", "access_node": "PAV_E_04"},
+    {"code": "E0403", "name": "Aula E0403", "pavilion": "E", "level": "04", "access_node": "PAV_E_04"},
+    {"code": "E0404", "name": "Aula E0404", "pavilion": "E", "level": "04", "access_node": "PAV_E_04"},
+    {"code": "E0405", "name": "Aula E0405", "pavilion": "E", "level": "04", "access_node": "PAV_E_04"},
+    {"code": "E0406", "name": "Aula E0406", "pavilion": "E", "level": "04", "access_node": "PAV_E_04"},
+
+    {"code": "D0101", "name": "Aula D0101", "pavilion": "D", "level": "01", "access_node": "PAV_D_01"},
+    {"code": "D0102", "name": "Aula D0102", "pavilion": "D", "level": "01", "access_node": "PAV_D_01"},
+    {"code": "D0103", "name": "Aula D0103", "pavilion": "D", "level": "01", "access_node": "PAV_D_01"},
+    {"code": "D0104", "name": "Aula D0104", "pavilion": "D", "level": "01", "access_node": "PAV_D_01"},
+    {"code": "D0105", "name": "Aula D0105", "pavilion": "D", "level": "01", "access_node": "PAV_D_01"},
+    {"code": "D0106", "name": "Aula D0106", "pavilion": "D", "level": "01", "access_node": "PAV_D_01"},
+
+    {"code": "D0201", "name": "Aula D0201", "pavilion": "D", "level": "02", "access_node": "PAV_D_02"},
+    {"code": "D0202", "name": "Aula D0202", "pavilion": "D", "level": "02", "access_node": "PAV_D_02"},
+    {"code": "D0203", "name": "Aula D0203", "pavilion": "D", "level": "02", "access_node": "PAV_D_02"},
+    {"code": "D0204", "name": "Aula D0204", "pavilion": "D", "level": "02", "access_node": "PAV_D_02"},
+    {"code": "D0205", "name": "Aula D0205", "pavilion": "D", "level": "02", "access_node": "PAV_D_02"},
+    {"code": "D0206", "name": "Aula D0206", "pavilion": "D", "level": "02", "access_node": "PAV_D_02"},
+
+    {"code": "D0301", "name": "Aula D0301", "pavilion": "D", "level": "03", "access_node": "PAV_D_03"},
+    {"code": "D0302", "name": "Aula D0302", "pavilion": "D", "level": "03", "access_node": "PAV_D_03"},
+    {"code": "D0303", "name": "Aula D0303", "pavilion": "D", "level": "03", "access_node": "PAV_D_03"},
+    {"code": "D0304", "name": "Aula D0304", "pavilion": "D", "level": "03", "access_node": "PAV_D_03"},
+    {"code": "D0305", "name": "Aula D0305", "pavilion": "D", "level": "03", "access_node": "PAV_D_03"},
+    {"code": "D0306", "name": "Aula D0306", "pavilion": "D", "level": "03", "access_node": "PAV_D_03"},
+
+    {"code": "D0401", "name": "Aula D0401", "pavilion": "D", "level": "04", "access_node": "PAV_D_04"},
+    {"code": "D0402", "name": "Aula D0402", "pavilion": "D", "level": "04", "access_node": "PAV_D_04"},
+    {"code": "D0403", "name": "Aula D0403", "pavilion": "D", "level": "04", "access_node": "PAV_D_04"},
+    {"code": "D0404", "name": "Aula D0404", "pavilion": "D", "level": "04", "access_node": "PAV_D_04"},
+    {"code": "D0405", "name": "Aula D0405", "pavilion": "D", "level": "04", "access_node": "PAV_D_04"},
+    {"code": "D0406", "name": "Aula D0406", "pavilion": "D", "level": "04", "access_node": "PAV_D_04"}
+  ]
+}

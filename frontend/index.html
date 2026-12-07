@@ -1,0 +1,464 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101820">
+
+    <title>NaviVision</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <!-- ENCABEZADO -->
+        <header class="header">
+            <div class="brand">
+                <div class="brand-icon" aria-hidden="true">
+                    <span>NV</span>
+                </div>
+
+                <div class="brand-text">
+                    <h1>NaviVision</h1>
+                    <p>Tu entorno, más accesible</p>
+                </div>
+            </div>
+
+            <div class="accessibility-label">
+                <span aria-hidden="true">◉</span>
+                Asistencia visual
+            </div>
+        </header>
+
+
+        <!-- PRESENTACIÓN -->
+        <section class="welcome">
+            <h2>Explora tu entorno</h2>
+
+            <p>
+                Apunta la cámara hacia un elemento y descubre
+                qué hay a tu alrededor mediante asistencia por voz.
+            </p>
+        </section>
+
+
+        <!-- AJUSTES DE ACCESIBILIDAD -->
+        <section class="accessibility-panel" aria-label="Ajustes de texto">
+
+            <div class="accessibility-description">
+                <span class="accessibility-icon" aria-hidden="true">Aa</span>
+
+                <div>
+                    <h2>Tamaño del texto</h2>
+                    <p>Ajusta la lectura a tu comodidad</p>
+                </div>
+            </div>
+
+            <div class="text-controls">
+                <button
+                    id="decreaseTextButton"
+                    class="text-size-button"
+                    type="button"
+                    aria-label="Disminuir tamaño del texto"
+                >
+                    A−
+                </button>
+
+                <span id="textSizeValue" aria-live="polite">
+                    20 px
+                </span>
+
+                <button
+                    id="increaseTextButton"
+                    class="text-size-button"
+                    type="button"
+                    aria-label="Aumentar tamaño del texto"
+                >
+                    A+
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- NAVEGACIÓN INTERNA -->
+        <section class="navigation-card">
+
+            <div class="section-heading">
+                <h2>Navegación interior</h2>
+            </div>
+
+            <p>
+                Selecciona tu ubicación actual y el lugar al que deseas llegar.
+            </p>
+
+            <div class="navigation-form">
+
+                <!-- SELECTOR DE ORIGEN -->
+                <div class="custom-select-group">
+
+                    <label id="originLabel" for="originSelectButton">
+                        Ubicación de origen
+                    </label>
+
+                    <div class="custom-select origin-picker" id="originPicker">
+
+                        <button
+                            type="button"
+                            class="custom-select-trigger origin-trigger"
+                            id="originSelectButton"
+                            aria-expanded="false"
+                            aria-haspopup="listbox"
+                            aria-controls="originOptions"
+                        >
+                            <span class="select-icon origin-icon" aria-hidden="true">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    width="26"
+                                    height="26"
+                                    fill="none"
+                                >
+                                    <path
+                                        d="M20 10C20 15 12 22 12 22S4 15 4 10a8 8 0 1 1 16 0Z"
+                                        stroke="currentColor"
+                                        stroke-width="2"
+                                    />
+                                    <circle
+                                        cx="12"
+                                        cy="10"
+                                        r="2.5"
+                                        stroke="currentColor"
+                                        stroke-width="2"
+                                    />
+                                </svg>
+                            </span>
+
+                            <span class="select-content">
+                                <small class="select-label">PUNTO DE PARTIDA</small>
+
+                                <strong id="originSelectValue">
+                                    Cargando ubicaciones...
+                                </strong>
+
+                                <small class="select-description">
+                                    ¿Dónde te encuentras actualmente?
+                                </small>
+                            </span>
+
+                            <span class="select-arrow" aria-hidden="true">⌄</span>
+                        </button>
+
+                        <div
+                            class="custom-select-options"
+                            id="originOptions"
+                            role="listbox"
+                            aria-labelledby="originLabel"
+                            hidden
+                        ></div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SELECTOR DE DESTINO -->
+                <div class="custom-select-group">
+
+                    <label id="destinationLabel" for="destinationSelectButton">
+                        Ubicación de destino
+                    </label>
+
+                    <div class="custom-select destination-picker" id="destinationPicker">
+
+                        <button
+                            type="button"
+                            class="custom-select-trigger destination-trigger"
+                            id="destinationSelectButton"
+                            aria-expanded="false"
+                            aria-haspopup="listbox"
+                            aria-controls="destinationOptions"
+                        >
+                            <span class="select-icon destination-icon" aria-hidden="true">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    width="26"
+                                    height="26"
+                                    fill="none"
+                                >
+                                    <path
+                                        d="M4 20V5.5C4 4.67 4.67 4 5.5 4H18.5C19.33 4 20 4.67 20 5.5V20"
+                                        stroke="currentColor"
+                                        stroke-width="2"
+                                        stroke-linecap="round"
+                                    />
+                                    <path
+                                        d="M8 4V20M16 4V20M4 12H20"
+                                        stroke="currentColor"
+                                        stroke-width="2"
+                                        stroke-linecap="round"
+                                    />
+                                    <circle
+                                        cx="12"
+                                        cy="12"
+                                        r="2"
+                                        fill="currentColor"
+                                    />
+                                </svg>
+                            </span>
+
+                            <span class="select-content">
+                                <small class="select-label">PUNTO DE LLEGADA</small>
+
+                                <strong id="destinationSelectValue">
+                                    Selecciona un destino
+                                </strong>
+
+                                <small class="select-description">
+                                    ¿A dónde deseas llegar?
+                                </small>
+                            </span>
+
+                            <span class="select-arrow" aria-hidden="true">⌄</span>
+                        </button>
+
+                        <div
+                            class="custom-select-options"
+                            id="destinationOptions"
+                            role="listbox"
+                            aria-labelledby="destinationLabel"
+                            hidden
+                        ></div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- GENERAR RUTA -->
+                <button
+                    id="generateRouteButton"
+                    class="button button-primary"
+                    type="button"
+                    disabled
+                >
+                    Calcular ruta
+                </button>
+
+            </div>
+
+
+            <!-- PROGRESO DE NAVEGACIÓN -->
+            <div
+                id="routeProgress"
+                class="route-progress"
+                hidden
+            >
+
+                <h3>Instrucción de navegación</h3>
+
+                <p id="routeStepValue">
+                    Paso 0
+                </p>
+
+                <p
+                    id="routeInstructionText"
+                    aria-live="polite"
+                >
+                    Esperando indicaciones...
+                </p>
+
+                <button
+                    id="nextInstructionButton"
+                    class="button button-secondary"
+                    type="button"
+                    disabled
+                >
+                    Siguiente instrucción
+                </button>
+
+            </div>
+
+
+            <!-- ESTADO DE NAVEGACIÓN -->
+            <p
+                id="routeStatus"
+                role="status"
+                aria-live="polite"
+            >
+                Selecciona un origen y un destino.
+            </p>
+
+        </section>
+
+
+        <!-- CÁMARA -->
+        <section class="camera-card">
+
+            <div class="section-heading">
+                <h2>Cámara</h2>
+
+                <span class="camera-indicator">
+                    <span class="indicator-dot"></span>
+                    Vista en directo
+                </span>
+            </div>
+
+            <div class="camera-container">
+
+                <video
+                    id="camera"
+                    autoplay
+                    playsinline
+                    aria-label="Vista de la cámara"
+                ></video>
+
+                <div class="camera-placeholder">
+                    <span aria-hidden="true">◎</span>
+                    <p>Activa la cámara para comenzar</p>
+                </div>
+
+            </div>
+
+            <p class="camera-help">
+                Coloca la cámara frente al elemento que deseas reconocer.
+            </p>
+
+        </section>
+
+
+        <!-- ESTADO -->
+        <div
+            id="status"
+            class="status"
+            role="status"
+            aria-live="polite"
+        >
+            <span class="status-icon" aria-hidden="true">●</span>
+
+            <span class="status-text">
+                Cámara apagada
+            </span>
+        </div>
+
+
+        <!-- CONTROLES DE CÁMARA -->
+        <section class="controls">
+
+            <button
+                id="startCameraButton"
+                class="button button-primary"
+                type="button"
+            >
+                <span class="button-icon" aria-hidden="true">◉</span>
+                Activar cámara
+            </button>
+
+            <button
+                id="captureButton"
+                class="button button-secondary"
+                type="button"
+                disabled
+            >
+                <span class="button-icon" aria-hidden="true">◎</span>
+                Capturar imagen
+            </button>
+
+            <button
+                id="retryButton"
+                class="button button-outline"
+                type="button"
+                hidden
+            >
+                <span class="button-icon" aria-hidden="true">↻</span>
+                Nueva captura
+            </button>
+
+        </section>
+
+
+        <!-- ÚLTIMA CAPTURA -->
+        <section class="captured-container">
+
+            <div class="section-heading">
+                <h2>Última captura</h2>
+            </div>
+
+            <div class="captured-preview">
+
+                <img
+                    id="capturedImage"
+                    alt="Última imagen capturada"
+                >
+
+                <p class="empty-preview">
+                    La imagen capturada aparecerá aquí.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESULTADO -->
+        <section
+            id="resultContainer"
+            class="result-container"
+            hidden
+        >
+
+            <div class="result-heading">
+
+                <div class="result-icon" aria-hidden="true">
+                    ✓
+                </div>
+
+                <div>
+                    <h2>Resultado del análisis</h2>
+                    <p>Información identificada</p>
+                </div>
+
+            </div>
+
+            <p id="resultText" class="result-text">
+                Esperando análisis...
+            </p>
+
+            <button
+                id="speakResultButton"
+                class="button button-primary speak-button"
+                type="button"
+            >
+                <span class="button-icon" aria-hidden="true">♫</span>
+                Escuchar resultado
+            </button>
+
+        </section>
+
+
+        <!-- PIE DE PÁGINA -->
+        <footer class="footer">
+            <p>
+                NaviVision · Tecnología para una orientación más accesible
+            </p>
+        </footer>
+
+
+        <!-- CANVAS INTERNO -->
+        <canvas
+            id="canvas"
+            width="400"
+            height="300"
+            hidden
+        ></canvas>
+
+    </main>
+
+    <script src="js/camera.js"></script>
+
+</body>
+</html>
